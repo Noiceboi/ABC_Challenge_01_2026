@@ -1,0 +1,49 @@
+# Large files
+*.pth
+*.npy
+*.pkl
+*.h5
+*.hdf5
+
+# Dataset files
+Dataset/BLE Data/*.csv
+Dataset/Processed/*.csv
+Dataset/Processed/*.npy
+
+# Model checkpoints
+models/**/*.pth
+models/**/*.pkl
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+~$*
